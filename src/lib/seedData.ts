@@ -1,0 +1,133 @@
+export const SEED_CATEGORIES = [
+  "General Packaging",
+  "Hessian Bags",
+  "Hessian Cloth",
+  "Jute",
+  "Fabric & Mesh",
+  "Twine & Bags",
+  "Leno Rolls & Fabric",
+  "Misc (GST 18%)",
+  "Leno Bags",
+];
+
+export type SeedItem = {
+  name: string;
+  category: string;
+  gst_rate: 5 | 18;
+  unit: string;
+  notes?: string;
+};
+
+export const SEED_ITEMS: SeedItem[] = [
+  // GST 5%
+  { name: "2 Ply Corrugated Roll", category: "General Packaging", gst_rate: 5, unit: "Rolls" },
+  { name: "Baler Twine Yarn", category: "General Packaging", gst_rate: 5, unit: "Kgs" },
+  { name: "Bamboo Mats", category: "General Packaging", gst_rate: 5, unit: "Pieces" },
+  { name: "Corrugated Rolls", category: "General Packaging", gst_rate: 5, unit: "Rolls" },
+  { name: "Kraft Linnar", category: "General Packaging", gst_rate: 5, unit: "Rolls" },
+  { name: "Waste Paper", category: "General Packaging", gst_rate: 5, unit: "Kgs" },
+
+  { name: "Hessian Bags", category: "Hessian Bags", gst_rate: 5, unit: "Bags" },
+  { name: "Hessian Bags (C)", category: "Hessian Bags", gst_rate: 5, unit: "Bags" },
+  { name: "Hessian Bags (M)", category: "Hessian Bags", gst_rate: 5, unit: "Bags" },
+
+  { name: "Hessian Cloth", category: "Hessian Cloth", gst_rate: 5, unit: "Meters" },
+  { name: "Hessian Cloth 1250", category: "Hessian Cloth", gst_rate: 5, unit: "Meters" },
+  { name: "Hessian Cloth (Mts)", category: "Hessian Cloth", gst_rate: 5, unit: "Meters" },
+  { name: "Hessian Cloth (Yards)", category: "Hessian Cloth", gst_rate: 5, unit: "Yards" },
+
+  { name: "Jute Fabric", category: "Jute", gst_rate: 5, unit: "Meters" },
+  { name: "Jute Yarn", category: "Jute", gst_rate: 5, unit: "Kgs" },
+  { name: "Jute Yarn (for Hc)", category: "Jute", gst_rate: 5, unit: "Kgs" },
+
+  { name: "Mesh Fabric 12×15", category: "Fabric & Mesh", gst_rate: 5, unit: "Meters" },
+  { name: "Monofilament Fabrics", category: "Fabric & Mesh", gst_rate: 5, unit: "Meters" },
+
+  { name: "Old PP Bags", category: "Twine & Bags", gst_rate: 5, unit: "Bags" },
+  { name: "Plastic Twine", category: "Twine & Bags", gst_rate: 5, unit: "Kgs" },
+  { name: "PP Baler Twine", category: "Twine & Bags", gst_rate: 5, unit: "Kgs" },
+  { name: "Soyabean", category: "Twine & Bags", gst_rate: 5, unit: "Kgs" },
+
+  // GST 18%
+  { name: "LENO 13×40 FT RM", category: "Leno Rolls & Fabric", gst_rate: 18, unit: "Rolls" },
+  { name: "Leno 13×40 Tiger White", category: "Leno Rolls & Fabric", gst_rate: 18, unit: "Rolls" },
+  { name: "LENO 23×41 SILVER", category: "Leno Rolls & Fabric", gst_rate: 18, unit: "Rolls" },
+
+  { name: "Crate", category: "Misc (GST 18%)", gst_rate: 18, unit: "Pieces" },
+  { name: "Gravure Cylinder", category: "Misc (GST 18%)", gst_rate: 18, unit: "Pieces" },
+
+  // Leno bags massive list
+  { name: "Leno Bags", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10×21 Sp", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10×22 T", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10×25", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10×27 (10.5×24) L", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10×38 T", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10×40 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10.5×39 K", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 10.5×42", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×22 Sk", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×23", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×23 LY", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×24 SK", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×25", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×25 Pl", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×26", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×27 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×27 L", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×27 SK", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×28", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×37", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 11×38", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 16×40 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 16×43", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 17×32 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 17×41", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×32 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×32 IAS", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×32 TE", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×32 Yellow", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×33 L", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×34 L", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×34 SP", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×36 KNZ", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18×40", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 18.5×33 K", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+
+  { name: "Leno Bags 19×34", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×34 Apl", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×35 Modi", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×35 Silver Y", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×36", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×36 PY Tiger", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×40 L", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 19×41", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×28 PP", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×30 A", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×30 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Apl 41 Grm", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Apl 46 Grm", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Apl 50 Grm", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 BPG", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Dm", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Modi", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Modi 41", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Modi 60 Grm", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Rk 50 Grm", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×32 Vk", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×33 Ft", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×33 I", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×33 PY", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×33 Silver G", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×33 Silver Y", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×34", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×35", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×35 Silver B", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×36", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×38 A", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×38 D", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×38 Modi", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×39 Bharat", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+  { name: "Leno Bags 20×39 PP Delta", category: "Leno Bags", gst_rate: 18, unit: "Bags" },
+];
